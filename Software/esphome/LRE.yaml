@@ -51,18 +51,18 @@ globals:
 
 output:
   - platform: ledc
-    pin: GPIO3
+    pin: GPIO6
     id: led_r
     #Max percentage (66,66%) ^ gamma correction = max power
     #max_power: 90%
     
   - platform: ledc
-    pin: GPIO4
+    pin: GPIO7
     id: led_g
     max_power: 50%
     
   - platform: ledc
-    pin: GPIO2
+    pin: GPIO5
     id: led_b
     max_power: 65%
 
@@ -79,7 +79,7 @@ light:
 binary_sensor:
   - platform: gpio
     pin:
-      number: GPIO5
+      number: GPIO10
       mode:
         input: true
         pullup: true
