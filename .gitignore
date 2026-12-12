@@ -4,3 +4,8 @@
 *-backups/
 .history/
 fp-info-cache
+*.bak
+
+# Fabrication outputs: attached to GitHub releases instead
+Circuits/LRE_Xiao_Addon/production/
+Circuits/LRE_Xiao_Addon/log.txt
