@@ -6,6 +6,9 @@
 fp-info-cache
 *.bak
 
-# Fabrication outputs: attached to GitHub releases instead
+# fab outputs (in releases)
 Circuits/LRE_Xiao_Addon/production/
 Circuits/LRE_Xiao_Addon/log.txt
+
+# third-party datasheets
+Datasheets/
